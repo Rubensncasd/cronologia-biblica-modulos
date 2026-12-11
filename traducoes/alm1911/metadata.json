@@ -1,0 +1,11 @@
+{
+  "id": "alm1911",
+  "nome": "Almeida 1911",
+  "sigla": "ALM1911",
+  "licenca": "Domínio Público",
+  "creditos": "Tradução de João Ferreira de Almeida, edição de 1911. Domínio público.",
+  "fonte": "Projeto biblia.publica (github.com/Projeto-Euaggelion/biblia.publica)",
+  "livros": 66,
+  "versiculos": 31101,
+  "formato": "JSON, um arquivo por livro: {name, abbrev, chapters: [{number, verses: [{number, text}]}]}"
+}
