@@ -32,4 +32,4 @@ instalada funciona em todas elas.
 - **Bíblia Livre (BLIVRE)** — Copyright © 2018 Diego Santos, Mario Sérgio e Marco Teles.
   Licença Creative Commons Atribuição 3.0 Brasil (CC BY 3.0).
 - Arquivos-fonte obtidos do projeto [biblia.publica](https://github.com/Projeto-Euaggelion/biblia.publica).
-- O Cronologia Bíblica é um projeto de Rubens.
+- O Cronologia Bíblica é um projeto de Rubens Design.
