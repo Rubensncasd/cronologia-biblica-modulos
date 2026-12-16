@@ -6,6 +6,6 @@
   "creditos": "Bíblia Livre (BLIVRE), Copyright © 2018 Diego Santos, Mario Sérgio e Marco Teles. Licença Creative Commons Atribuição 3.0 Brasil.",
   "fonte": "Projeto biblia.publica (github.com/Projeto-Euaggelion/biblia.publica)",
   "livros": 66,
-  "versiculos": 31101,
+  "versiculos": 31102,
   "formato": "JSON, um arquivo por livro: {name, abbrev, chapters: [{number, verses: [{number, text}]}]}"
 }
